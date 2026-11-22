@@ -18,7 +18,11 @@ Player de música independente para Android, com busca e reprodução de faixas,
 
 ## Capturas de tela
 
-As capturas reais da versão Yangeesically serão adicionadas aqui quando estiverem disponíveis. Nenhuma imagem de outro aplicativo é apresentada como tela desta versão.
+As três imagens abaixo são capturas reais do aplicativo Yangeesically: introdução, tela inicial e player.
+
+| Primeiros passos | Tela inicial | Player |
+| --- | --- | --- |
+| ![Onboarding do Yangeesically](screenshots/onboarding.webp) | ![Tela inicial do Yangeesically](screenshots/inicio.webp) | ![Player do Yangeesically](screenshots/player.webp) |
 
 ## Instalação
 
@@ -54,7 +58,11 @@ An independent Android music player with music search and playback, Spotify play
 
 ## Screenshots
 
-Real screenshots from the Yangeesically release will be added here when provided. No image from another app is presented as a screenshot of this release.
+These are three real screenshots from Yangeesically: onboarding, home screen and player.
+
+| Getting started | Home screen | Player |
+| --- | --- | --- |
+| ![Yangeesically onboarding](screenshots/onboarding.webp) | ![Yangeesically home screen](screenshots/inicio.webp) | ![Yangeesically player](screenshots/player.webp) |
 
 ## Installation
 
