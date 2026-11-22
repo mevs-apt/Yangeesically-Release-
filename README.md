@@ -1,36 +1,53 @@
-# Yangeesically para Android
+<p align="center">
+  <strong>YANGEESICALLY</strong><br>
+  <em>Player de música para Android · Android music player</em>
+</p>
 
-Player de música independente para Android, com busca e reprodução de faixas, playlists Spotify, reprodução offline e letras sincronizadas. O APK de pré-lançamento está disponível diretamente na Release do GitHub.
+<p align="center">
+  <a href="https://github.com/mevs-apt/Yangeesically-Release-/releases/download/v1.9.9/app-prod-arm64-v8a-release.apk"><strong>Baixar Yangee 1.9.9 · Android ARM64</strong></a>
+  ·
+  <a href="https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/v1.9.9">Ver Release e notas</a>
+</p>
 
-**[Baixar APK da beta v1.9.5](https://github.com/mevs-apt/Yangeesically-Release-/releases/download/yangeesically/yangeerelease.apk)** · **[Notas e arquivos da Release](https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/yangeesically)**
+---
 
-> Esta é uma versão de pré-lançamento. O APK publicado nesta tag chama-se `yangeerelease.apk`. Para obter a versão de produção mais recente, consulte a página [Releases](https://github.com/mevs-apt/Yangeesically-Release-/releases).
+## Sobre o projeto
+
+Yangeesically é um player de música independente para Android. A versão atual destacada neste repositório é a **Yangee 1.9.9**, distribuída como APK de produção para dispositivos **ARM64**.
 
 ## Recursos
 
-- Buscar, navegar e reproduzir músicas disponíveis no YouTube Music.
-- Conectar Spotify para ouvir playlists e músicas curtidas da conta.
-- Salvar faixas para reprodução offline, com metadados incorporados.
-- Continuar ouvindo em segundo plano.
-- Acompanhar letras com destaque sincronizado por palavra, quando houver letras disponíveis.
-- Usar controles de velocidade, temporizador de sono e equalizador do sistema.
-- Explorar interface com arte animada e temas que acompanham a capa do álbum.
+- Pesquise e reproduza músicas pelo YouTube Music.
+- Continue ouvindo em segundo plano e acesse também as faixas da biblioteca local do celular.
+- Baixe faixas para ouvir offline; os metadados acompanham os arquivos baixados.
+- Conecte sua conta Spotify para acessar playlists e músicas curtidas.
+- Acompanhe letras com destaque sincronizado por palavra quando houver letra disponível.
 
-## Capturas de tela
+## Capturas reais do aplicativo
 
-As três imagens abaixo são capturas reais do aplicativo Yangeesically: introdução, tela inicial e player.
+As imagens abaixo são capturas reais das telas de primeiros passos, tela inicial e player. Elas não são mockups.
 
 | Primeiros passos | Tela inicial | Player |
 | --- | --- | --- |
-| ![Onboarding do Yangeesically](screenshots/onboarding.webp) | ![Tela inicial do Yangeesically](screenshots/inicio.webp) | ![Player do Yangeesically](screenshots/player.webp) |
+| ![Tela de primeiros passos do Yangeesically](screenshots/onboarding.webp) | ![Tela inicial do Yangeesically](screenshots/inicio.webp) | ![Player do Yangeesically](screenshots/player.webp) |
 
 ## Instalação
 
-Baixe o APK pela [Release de pré-lançamento v1.9.5](https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/yangeesically). Para instalar um APK baixado fora da loja, o Android pode pedir autorização para instalar apps da fonte escolhida. Uma atualização instalada por cima só funciona se for compatível com a assinatura do app existente.
+1. Baixe o [APK de produção ARM64 da Release Yangee 1.9.9](https://github.com/mevs-apt/Yangeesically-Release-/releases/download/v1.9.9/app-prod-arm64-v8a-release.apk).
+2. Abra o arquivo no Android e siga as instruções de instalação. O sistema pode pedir autorização para instalar aplicativos dessa fonte.
+
+A Release e seus arquivos estão disponíveis na página de [Yangee 1.9.9](https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/v1.9.9).
+
+## Contato
+
+- **Responsável:** Yangee
+- **Instagram:** [@maiconocean](https://instagram.com/maiconocean)
+- **E-mail:** [yangeelink@gmail.com](mailto:yangeelink@gmail.com)
+- **Sobre o dono:** [yangee.onrender.com/yang](https://yangee.onrender.com/yang)
 
 ## Aviso
 
-O Yangeesically é independente e não é afiliado nem endossado pelo Google ou YouTube. O aplicativo não hospeda arquivos de música; os usuários são responsáveis por respeitar as leis aplicáveis e os termos dos serviços usados.
+Yangeesically é um projeto independente, sem afiliação com Google, YouTube ou Spotify. O uso dos serviços conectados e das mídias deve respeitar as leis aplicáveis e os termos dos respectivos serviços.
 
 ## Licença
 
@@ -38,40 +55,44 @@ Consulte [`LICENSE`](LICENSE) (GPL-3.0).
 
 ---
 
-# Yangeesically for Android
+## English
 
-An independent Android music player with music search and playback, Spotify playlists, offline listening and synchronized lyrics. The pre-release APK is available directly from GitHub Releases.
+Yangeesically is an independent music player for Android. The current release featured in this repository is **Yangee 1.9.9**, distributed as a production APK for **ARM64** devices.
 
-**[Download the v1.9.5 beta APK](https://github.com/mevs-apt/Yangeesically-Release-/releases/download/yangeesically/yangeerelease.apk)** · **[Release notes and files](https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/yangeesically)**
+### Features
 
-> This is a pre-release build. The APK published on this tag is named `yangeerelease.apk`. For the latest production release, see the [Releases page](https://github.com/mevs-apt/Yangeesically-Release-/releases).
+- Search for and play music through YouTube Music.
+- Keep listening in the background and access tracks in your phone’s local library.
+- Download tracks for offline listening; metadata stays with downloaded files.
+- Connect your Spotify account to access playlists and liked songs.
+- Follow word-synced lyrics when lyrics are available.
 
-## Features
+### Real app screenshots
 
-- Search, browse and play music available on YouTube Music.
-- Connect Spotify to play account playlists and liked songs.
-- Save tracks for offline playback with embedded metadata.
-- Keep listening in the background.
-- Follow word-synchronized lyrics when available.
-- Use playback speed controls, a sleep timer and the system equalizer.
-- Browse an interface with animated album artwork and artwork-driven themes.
-
-## Screenshots
-
-These are three real screenshots from Yangeesically: onboarding, home screen and player.
+These are real screenshots of onboarding, the home screen, and the player—not mockups.
 
 | Getting started | Home screen | Player |
 | --- | --- | --- |
-| ![Yangeesically onboarding](screenshots/onboarding.webp) | ![Yangeesically home screen](screenshots/inicio.webp) | ![Yangeesically player](screenshots/player.webp) |
+| ![Yangeesically getting started screen](screenshots/onboarding.webp) | ![Yangeesically home screen](screenshots/inicio.webp) | ![Yangeesically player](screenshots/player.webp) |
 
-## Installation
+### Installation
 
-Download the APK from the [v1.9.5 pre-release](https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/yangeesically). When sideloading an APK, Android may ask you to allow installs from the chosen source. Installing over an existing app requires a compatible signing key.
+1. Download the [Yangee 1.9.9 production APK for ARM64](https://github.com/mevs-apt/Yangeesically-Release-/releases/download/v1.9.9/app-prod-arm64-v8a-release.apk).
+2. Open the file on Android and follow the installation instructions. Android may ask you to allow installs from that source.
 
-## Disclaimer
+See the [Yangee 1.9.9 release page](https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/v1.9.9) for the release and its files.
 
-Yangeesically is independent and is not affiliated with or endorsed by Google or YouTube. The app does not host music files; users are responsible for complying with applicable laws and third-party service terms.
+### Contact
 
-## License
+- **Project owner:** Yangee
+- **Instagram:** [@maiconocean](https://instagram.com/maiconocean)
+- **Email:** [yangeelink@gmail.com](mailto:yangeelink@gmail.com)
+- **About the owner:** [yangee.onrender.com/yang](https://yangee.onrender.com/yang)
+
+### Disclaimer
+
+Yangeesically is an independent project and is not affiliated with Google, YouTube, or Spotify. Use of connected services and media must comply with applicable laws and the terms of those services.
+
+### License
 
 See [`LICENSE`](LICENSE) (GPL-3.0).
