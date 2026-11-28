@@ -4,39 +4,39 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mevs-apt/Yangeesically-Release-/releases/download/v1.9.9/app-prod-arm64-v8a-release.apk"><strong>Baixar Yangee 1.9.9 · Android ARM64</strong></a>
+  <a href="https://github.com/mevs-apt/Yangeesically-Release-/releases/download/v1.10.3/yangeesically-universal.apk"><strong>Baixar Yangee 1.10.3 · APK universal</strong></a>
   ·
-  <a href="https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/v1.9.9">Ver Release e notas</a>
+  <a href="https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/v1.10.3">Ver Release e notas</a>
 </p>
 
 ---
 
 ## Sobre o projeto
 
-Yangeesically é um player de música independente para Android. A versão atual destacada neste repositório é a **Yangee 1.9.9**, distribuída como APK de produção para dispositivos **ARM64**.
+Yangeesically é um player de música independente para Android. A versão em destaque é a **Yangee 1.10.3**, distribuída como APK universal para **ARM64, ARMv7 e x86_64** (versionCode 51).
 
 ## Recursos
 
-- Pesquise e reproduza músicas pelo YouTube Music.
-- Continue ouvindo em segundo plano e acesse também as faixas da biblioteca local do celular.
-- Baixe faixas para ouvir offline; os metadados acompanham os arquivos baixados.
-- Conecte sua conta Spotify para acessar playlists e músicas curtidas.
-- Acompanhe letras com destaque sincronizado por palavra quando houver letra disponível.
+- Busca e reprodução de músicas pelo YouTube Music.
+- Reprodução em segundo plano e acesso à biblioteca local do celular.
+- Recursos para ouvir músicas offline, conforme a disponibilidade no aplicativo.
+- Integração com conta Spotify para playlists e músicas curtidas.
+- Letras sincronizadas quando disponíveis.
 
-## Capturas reais do aplicativo
+## Mockups de demonstração
 
-As imagens abaixo são capturas reais das telas de primeiros passos, tela inicial e player. Elas não são mockups.
+As imagens abaixo são mockups ilustrativos para apresentar a interface. Os nomes, faixas e artes dentro dos cartões são fictícios; as imagens não são capturas reais de reprodução nem indicam autorização ou afiliação de artistas ou serviços.
 
-| Primeiros passos | Tela inicial | Player |
+| Primeiros passos | Tela inicial | Player demonstrativo |
 | --- | --- | --- |
-| ![Tela de primeiros passos do Yangeesically](screenshots/onboarding.webp) | ![Tela inicial do Yangeesically](screenshots/inicio.webp) | ![Player do Yangeesically](screenshots/player.webp) |
+| ![Mockup fictício da tela de primeiros passos do Yangeesically](screenshots/demo/onboarding.png) | ![Mockup fictício da tela inicial do Yangeesically](screenshots/demo/home.png) | ![Mockup fictício do player do Yangeesically](screenshots/demo/player.png) |
 
 ## Instalação
 
-1. Baixe o [APK de produção ARM64 da Release Yangee 1.9.9](https://github.com/mevs-apt/Yangeesically-Release-/releases/download/v1.9.9/app-prod-arm64-v8a-release.apk).
+1. Baixe o [APK universal Yangee 1.10.3](https://github.com/mevs-apt/Yangeesically-Release-/releases/download/v1.10.3/yangeesically-universal.apk).
 2. Abra o arquivo no Android e siga as instruções de instalação. O sistema pode pedir autorização para instalar aplicativos dessa fonte.
 
-A Release e seus arquivos estão disponíveis na página de [Yangee 1.9.9](https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/v1.9.9).
+A versão atual e suas notas estão na página da [Release Yangee 1.10.3](https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/v1.10.3).
 
 ## Contato
 
@@ -57,30 +57,30 @@ Consulte [`LICENSE`](LICENSE) (GPL-3.0).
 
 ## English
 
-Yangeesically is an independent music player for Android. The current release featured in this repository is **Yangee 1.9.9**, distributed as a production APK for **ARM64** devices.
+Yangeesically is an independent music player for Android. The featured version is **Yangee 1.10.3**, distributed as a universal APK for **ARM64, ARMv7, and x86_64** (versionCode 51).
 
 ### Features
 
-- Search for and play music through YouTube Music.
-- Keep listening in the background and access tracks in your phone’s local library.
-- Download tracks for offline listening; metadata stays with downloaded files.
-- Connect your Spotify account to access playlists and liked songs.
-- Follow word-synced lyrics when lyrics are available.
+- Search and playback through YouTube Music.
+- Background playback and access to the phone’s local library.
+- Offline listening features, subject to availability in the app.
+- Spotify account integration for playlists and liked songs.
+- Synced lyrics when available.
 
-### Real app screenshots
+### Demo mockups
 
-These are real screenshots of onboarding, the home screen, and the player—not mockups.
+The images below are illustrative UI mockups. Track names, artist names, and artwork shown in the cards are fictional; these are not real playback screenshots and do not imply artist or service endorsement or authorization.
 
-| Getting started | Home screen | Player |
+| Getting started | Home screen | Demo player |
 | --- | --- | --- |
-| ![Yangeesically getting started screen](screenshots/onboarding.webp) | ![Yangeesically home screen](screenshots/inicio.webp) | ![Yangeesically player](screenshots/player.webp) |
+| ![Fictional Yangeesically getting started mockup](screenshots/demo/onboarding.png) | ![Fictional Yangeesically home screen mockup](screenshots/demo/home.png) | ![Fictional Yangeesically player mockup](screenshots/demo/player.png) |
 
 ### Installation
 
-1. Download the [Yangee 1.9.9 production APK for ARM64](https://github.com/mevs-apt/Yangeesically-Release-/releases/download/v1.9.9/app-prod-arm64-v8a-release.apk).
+1. Download the [Yangee 1.10.3 universal APK](https://github.com/mevs-apt/Yangeesically-Release-/releases/download/v1.10.3/yangeesically-universal.apk).
 2. Open the file on Android and follow the installation instructions. Android may ask you to allow installs from that source.
 
-See the [Yangee 1.9.9 release page](https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/v1.9.9) for the release and its files.
+See the [Yangee 1.10.3 release page](https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/v1.10.3) for the current version and release notes.
 
 ### Contact
 
