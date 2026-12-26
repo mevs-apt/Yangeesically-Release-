@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mevs-apt/Yangeesically-Release-/releases/download/v1.10.3/yangeesically-universal.apk"><strong>Baixar Yangee 1.10.3 · APK universal</strong></a>
+  <a href="https://github.com/mevs-apt/Yangeesically-Release-/releases/download/v1.10.8/yangeesically-universal.apk"><strong>Baixar Yangee 1.10.3 · APK universal</strong></a>
   ·
   <a href="https://github.com/mevs-apt/Yangeesically-Release-/releases/tag/v1.10.3">Ver Release e notas</a>
 </p>
